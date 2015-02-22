@@ -15,6 +15,7 @@ It's really simple even if you aren't a geek or a GitHub Master.
 
 
 Still harsh? No problem, we can do it for you!
+
 1. Visit the [issues page](https://github.com/OpenThessaloniki/openthessaloniki.github.io/issues/)
 1. Press the green button "New issue"
 1. Submit your issue.
