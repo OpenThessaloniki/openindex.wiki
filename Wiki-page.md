@@ -11,7 +11,17 @@ It's really simple even if you aren't a geek or a GitHub Master.
 1. Write a comment to describe what you did under "Commit changes"
 1. Press the green button "Commit changes"
 
-*Kudos, you are ready!*
+* Kudos, you are ready!*
+
+
+Still harsh? No problem, we can do it for you!
+1. Visit the [issues page](https://github.com/OpenThessaloniki/openthessaloniki.github.io/issues/)
+1. Press the green button "New issue"
+1. Submit your issue.
+
+*Kudos, some nice girl or guy will add the link you've suggested!*
+
+
 
 
 
