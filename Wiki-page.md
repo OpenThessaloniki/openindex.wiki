@@ -10,6 +10,7 @@ It's really simple even if you aren't a geek or a GitHub Master.
 1. Add the data you wish by following the existing structure
 1. Write a comment to describe what you did under "Commit changes"
 1. Press the green button "Commit changes"
+
 *Kudos, you are ready!*
 
 
