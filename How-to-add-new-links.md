@@ -7,10 +7,9 @@ It's really simple even if you aren't a geek or a GitHub Master.
 1. [Sign up](https://github.com/join)
 1. Visit our [repository](https://github.com/OpenThessaloniki/openthessaloniki.github.io)
 1. Open [this](https://github.com/OpenThessaloniki/openthessaloniki.github.io/blob/master/_data/openindex.yaml) file containing the data
-1. Select the edit option
 1. Add the data you wish by following the existing structure
-1. Write a comment to describe what you did under "Commit changes"
-1. Press the green button "Commit changes"
+1. Create a pull request as it is described [here](https://help.github.com/articles/editing-files-in-another-user-s-repository/) 
+1. Your data will be added after we will accept the pull request
 
 *Kudos, your contribution is now online!*
 
